@@ -11,7 +11,7 @@
 <a href="mailto:kanadeavinash098@gmail.com">
 <img src="https://img.shields.io/badge/Email-141414?style=flat&logo=gmail&logoColor=EA4335" alt="Email" />
 </a>
-<a href="[View / Download Resume (PDF)](https://github.com/Avinash-kanade/Avinash-kanade/blob/main/Avinash_Kanade_Resume.pdf)" target="_blank">
+<a href="https://drive.google.com/file/d/1-lyOAeYVsZ9Nh3Z0NNzTto_Qf7c5UAbi/view?usp=drive_link" target="_blank">
 <img src="https://img.shields.io/badge/Resume-141414?style=flat&logo=googledrive&logoColor=34A853" alt="Resume" />
 </a>
 </p>
