@@ -125,15 +125,16 @@ Passionate **BBA in Computer Applications** graduate currently pursuing the **Ce
 - **AI-Powered Quality Engineering:** SQA/QMS, LLMs, GenAI Synthetic Test Data, Prompt Engineering, Chatbot/Bias Testing, Spring Cloud Contract Testing & Agentic QA Workflows.
 
 ---
-
 ## 📂 Highlighted Automation Projects
 
-### 🔹 Enterprise Web Application Test Automation Suite (POM)
+### 🔹 [Enterprise Web Application Test Automation Suite (POM)](https://github.com/Avinash-kanade/Selenium)
 - **Tech Stack:** Java, Selenium WebDriver, TestNG, Jenkins, Git, ExtentReports
 - Developed an end-to-end regression automation framework automating **65+ critical test flows**, reducing manual testing effort by **60%**.
 - Integrated with Jenkins CI/CD to run automated smoke tests on code commits and send HTML execution reports.
+- **Reports & Proof:** [View Repository](https://github.com/Avinash-kanade/Selenium) | *(Add ExtentReports / Allure HTML report link or screenshot here)*
 
-### 🔹 Cross-Browser & REST API Automation Framework
+### 🔹 [Cross-Browser & REST API Automation Framework](https://github.com/Avinash-kanade/PlayWright)
 - **Tech Stack:** Playwright, Python, Postman, SQL
 - Built resilient automated UI regression scripts executing in parallel across **Chromium, Firefox, and WebKit**.
 - Designed automated REST API test collections in Postman, validating JSON schemas, status codes, and backend database integrity via SQL queries.
+- **Reports & Proof:** [View Repository](https://github.com/Avinash-kanade/PlayWright) | *(Add ExtentReports / Allure HTML report link or screenshot here)*
