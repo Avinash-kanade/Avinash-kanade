@@ -140,5 +140,5 @@ Passionate **BBA in Computer Applications** graduate currently pursuing the **Ce
 - Built resilient automated UI regression scripts executing across **Chromium, Firefox, and WebKit**.
 - **Latest Execution Proof (18/18 Passed — 0 Failed, 0 Skipped):**
   | Summary Dashboard | Test Execution Details |
-  | :---: | :---: |
-  | ![Playwright ExtentReport Summary](PASTE_IMAGE_2_URL_HERE) | ![Playwright Test Cases](PASTE_IMAGE_1_URL_HERE) |
+| :---: | :---: |
+| ![Playwright ExtentReport Summary](https://github.com/Avinash-kanade/Avinash-kanade/blob/main/PASTE_IMAGE_2_URL_HERE) | ![Playwright Test Cases](https://github.com/Avinash-kanade/Avinash-kanade/blob/main/PASTE_IMAGE_1_URL_HERE) |
