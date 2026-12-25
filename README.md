@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=220&section=header&text=Avinash%20Kanade&fontSize=50&fontAlignY=35&desc=QA%20Automation%20%26%20AI-QA%20Engineer%20%7C%20CCST%20(C-DAC)%20%7C%20BBA(CA)&descSize=19&descAlignY=58&animation=fadeIn" width="100%" alt="Avinash Kanade Header"desc=QA%20Automation%20Engineer%20%7C%20CCST%20CDAC%20%7C%20BBA%20CA&descSize=20 />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00B4D8&height=200&section=header&text=Avinash%20Kanade&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=QA%20Automation%20Engineer%20-%20CCST%20CDAC&descSize=20&descAlignY=60" width="100%" alt="Avinash Kanade Header" />
 
   <p align="center">
     <a href="https://linkedin.com/in/avinash-kanade0051" target="_blank">
@@ -26,14 +26,14 @@
 ---
 
 ## 👨‍💻 About Me
-Passionate **BBA in Computer Applications** graduate currently pursuing the **Certificate Course in Software Testing (CCST)** at **C-DAC ACTS, Pune**, combining strong software engineering fundamentals with modern **Web, API, Mobile, Performance, CI/CD, and AI-powered Quality Engineering**[cite: 1, 7, 27, 35, 47, 56].
+Passionate **BBA in Computer Applications** graduate currently pursuing the **Certificate Course in Software Testing (CCST)** at **C-DAC ACTS, Pune**, combining strong software engineering fundamentals with modern **Web, API, Mobile, Performance, CI/CD, and AI-powered Quality Engineering**.
 
 - 🎓 **Education:** CCST (Software Testing & QA Automation) at C-DAC ACTS, Pune | BBA in Computer Applications (CGPA: 8.7)
-- 🧪 **Test Automation:** Building scalable automation suites across **Web** (Selenium, Playwright), **API** (Postman, REST Assured), and **Mobile** (Appium)[cite: 35, 50, 53]
-- ⚙️ **CI/CD & DevOps:** Containerized & automated testing pipelines using **Git, Jenkins, Docker, Kubernetes**, and **GitHub Actions**[cite: 32, 33, 34, 46]
-- 🤖 **AI-Powered QA:** Leveraging **GitHub Copilot, Playwright AI Codegen/MCP, Postbot, Qase AI, Healenium, Applitools Eyes**, and **Prompt Engineering** for smart test generation and self-healing automation[cite: 30, 36, 40, 42, 50, 58]
-- 📊 **Quality & Process:** Agile/Scrum testing, STLC, defect lifecycle, and test management via **Jira, TestRail, Zephyr, Qase**, and **SonarQube**[cite: 3, 4, 5, 30, 31]
-- 📍 **Status:** Actively seeking entry-level **QA Automation Engineer / SDET / AI-QA** opportunities in Pune or Pan-India[cite: 60]
+- 🧪 **Test Automation:** Building scalable automation suites across **Web** (Selenium, Playwright), **API** (Postman, REST Assured), and **Mobile** (Appium)
+- ⚙️ **CI/CD & DevOps:** Containerized & automated testing pipelines using **Git, Jenkins, Docker, Kubernetes**, and **GitHub Actions**
+- 🤖 **AI-Powered QA:** Leveraging **GitHub Copilot, Playwright AI Codegen/MCP, Postbot, Qase AI, Healenium, Applitools Eyes**, and **Prompt Engineering** for smart test generation and self-healing automation
+- 📊 **Quality & Process:** Agile/Scrum testing, STLC, defect lifecycle, and test management via **Jira, TestRail, Zephyr, Qase**, and **SonarQube**
+- 📍 **Status:** Actively seeking entry-level **QA Automation Engineer / SDET / AI-QA** opportunities in Pune or Pan-India
 - 📄 **Resume:** [View / Download Resume (PDF)](https://drive.google.com/file/d/1mGOrI73kUIKaWr9NxgffcD0MRTmwxSZO/view?usp=drivesdk)
 
 ---
@@ -94,4 +94,46 @@ Passionate **BBA in Computer Applications** graduate currently pursuing the **Ce
 <p>
   <img src="https://img.shields.io/badge/Apache_Maven-141414?style=flat&logo=apachemaven&logoColor=C71A36" alt="Apache Maven" />
   <img src="https://img.shields.io/badge/Jenkins-141414?style=flat&logo=jenkins&logoColor=D24939" alt="Jenkins" />
-  <img src="
+  <img src="https://img.shields.io/badge/Docker-141414?style=flat&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-141414?style=flat&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-141414?style=flat&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Git-141414?style=flat&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Jira-141414?style=flat&logo=jira&logoColor=0052CC" alt="Jira" />
+  <img src="https://img.shields.io/badge/TestRail-141414?style=flat" alt="TestRail" />
+  <img src="https://img.shields.io/badge/Qase-141414?style=flat" alt="Qase" />
+  <img src="https://img.shields.io/badge/SonarQube-141414?style=flat&logo=sonarqube&logoColor=4E9BCD" alt="SonarQube" />
+</p>
+
+### 🤖 AI-Powered QA & Emerging Tech
+<p>
+  <img src="https://img.shields.io/badge/GitHub_Copilot-141414?style=flat&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Playwright_AI_Codegen_&_MCP-141414?style=flat" alt="Playwright AI Codegen & MCP" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-141414?style=flat" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/Postbot_(Postman_AI)-141414?style=flat" alt="Postbot" />
+  <img src="https://img.shields.io/badge/GenAI_&_LLM_Testing-141414?style=flat" alt="GenAI & LLM Testing" />
+  <img src="https://img.shields.io/badge/Chatbot_&_Bias_Testing-141414?style=flat" alt="Chatbot & Bias Testing" />
+</p>
+
+---
+
+## 📚 Core Training Modules (C-DAC CCST — July 2026)
+- **Operating Systems & Software Engineering:** Linux CLI, Shell Scripting, Process Management, SDLC, STLC, OOAD, UML, Agile/Scrum, Jira, Architecture Patterns & Code Reviews.
+- **Programming & Databases:** Core Java (OOP, Collections, Streams, Exceptions), MySQL, JDBC, JUnit 5, Python (`pytest`, Pandas, NumPy, Flask), HTML/CSS, JavaScript, TypeScript & Jest.
+- **Fundamentals of Testing & CI/CD:** Functional & Non-Functional Testing, Test Design (BVA/EP), Defect Lifecycle, Qase, Git, Docker, Jenkins Pipelines & Kubernetes.
+- **Web Automation:** Selenium WebDriver, TestNG, Grid, Playwright with Java, POM, Auth Reuse, Trace Viewer, Applitools Eyes & CI/CD Integration.
+- **Frameworks & Specialized Testing:** Maven, Data-Driven/Hybrid POM, Postman, REST Assured, Apache JMeter, k6, OWASP Security Testing, Appium (Android) & Cucumber BDD.
+- **AI-Powered Quality Engineering:** SQA/QMS, LLMs, GenAI Synthetic Test Data, Prompt Engineering, Chatbot/Bias Testing, Spring Cloud Contract Testing & Agentic QA Workflows.
+
+---
+
+## 📂 Highlighted Automation Projects
+
+### 🔹 Enterprise Web Application Test Automation Suite (POM)
+- **Tech Stack:** Java, Selenium WebDriver, TestNG, Jenkins, Git, ExtentReports
+- Developed an end-to-end regression automation framework automating **65+ critical test flows**, reducing manual testing effort by **60%**.
+- Integrated with Jenkins CI/CD to run automated smoke tests on code commits and send HTML execution reports.
+
+### 🔹 Cross-Browser & REST API Automation Framework
+- **Tech Stack:** Playwright, Python, Postman, SQL
+- Built resilient automated UI regression scripts executing in parallel across **Chromium, Firefox, and WebKit**.
+- Designed automated REST API test collections in Postman, validating JSON schemas, status codes, and backend database integrity via SQL queries.
