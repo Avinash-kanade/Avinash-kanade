@@ -1,3 +1,5 @@
+<img width="512" height="235" alt="image (1)" src="https://github.com/user-attachments/assets/a34d2aef-7b77-47bc-8d8e-8f04d8e1f82c" />
+<img width="512" height="228" alt="image" src="https://github.com/user-attachments/assets/910fcb6e-4e5b-41db-9079-48b423120b9f" />
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00B4D8&height=200&section=header&text=Avinash%20Kanade&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=QA%20Automation%20Engineer%20-%20CCST%20CDAC&descSize=20&descAlignY=60" width="100%" alt="Avinash Kanade Header" />
 
@@ -134,7 +136,9 @@ Passionate **BBA in Computer Applications** graduate currently pursuing the **Ce
 - **Reports & Proof:** [View Repository](https://github.com/Avinash-kanade/Selenium) | *(Add ExtentReports / Allure HTML report link or screenshot here)*
 
 ### 🔹 [Cross-Browser & REST API Automation Framework](https://github.com/Avinash-kanade/PlayWright)
-- **Tech Stack:** Playwright, Python, Postman, SQL
-- Built resilient automated UI regression scripts executing in parallel across **Chromium, Firefox, and WebKit**.
-- Designed automated REST API test collections in Postman, validating JSON schemas, status codes, and backend database integrity via SQL queries.
-- **Reports & Proof:** [View Repository](https://github.com/Avinash-kanade/PlayWright) | *(Add ExtentReports / Allure HTML report link or screenshot here)*
+- **Tech Stack:** Playwright, Java, TestNG, ExtentReports, Postman, SQL
+- Built resilient automated UI regression scripts executing across **Chromium, Firefox, and WebKit**.
+- **Latest Execution Proof (18/18 Passed — 0 Failed, 0 Skipped):**
+  | Summary Dashboard | Test Execution Details |
+  | :---: | :---: |
+  | ![Playwright ExtentReport Summary](PASTE_IMAGE_2_URL_HERE) | ![Playwright Test Cases](PASTE_IMAGE_1_URL_HERE) |
