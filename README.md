@@ -16,15 +16,10 @@
 </a>
 </p>
 
-<p align="center">
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00B4D8&center=true&vCenter=true&width=550&lines=QA+Automation+Engineer+%7C+SDET;Designing+Robust+Test+Automation+Frameworks;Selenium+%7C+Playwright+%7C+REST+Assured+%7C+Appium;CI%2FCD+Pipelines+with+Jenkins+%26+Docker" alt="Typing SVG" />
-</a>
-</p>
-</div>
+
 
 ## 👨‍💻 About Me
-Passionate **Quality Assurance Automation Engineer / SDET** currently enrolled at C-DAC, specializing in software testing methodologies, automated quality verification, and CI/CD quality gates.
+Passionate **Bachelor of Business Administration in Computer Applications /  currently enrolled at C-DAC, specializing in software testing methodologies, automated quality verification, and CI/CD quality gates.
 
 - 🎓 **Education:** Pursuing specialized training in Software Testing & QA Automation at C-DAC | BBA in Computer Applications (CGPA: 8.7).
 - 🧪 **Test Automation:** Designing modular, scalable test suites across Web (Selenium, Playwright), API (Postman, REST Assured), and Mobile (Appium).
