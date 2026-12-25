@@ -139,6 +139,3 @@ Passionate **BBA in Computer Applications** graduate currently pursuing the **Ce
 - Built resilient automated UI regression scripts executing across **Chromium, Firefox, and WebKit**.
 - **Latest Execution Proof (18/18 Passed — 0 Failed, 0 Skipped):**
 
-| Summary Dashboard | Test Execution Details |
-| :---: | :---: |
-| <img width="512" height="235" alt="Playwright ExtentReport Summary" src="https://github.com/user-attachments/assets/a34d2aef-7b77-47bc-8d8e-8f04d8e1f82c" /> | <img width="512" height="228" alt="Playwright Test Cases" src="https://github.com/user-attachments/assets/910fcb6e-4e5b-41db-9079-48b423120b9f" /> |
