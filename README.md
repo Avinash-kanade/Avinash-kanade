@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=220&section=header&text=Avinash%20Kanade&fontSize=50&fontAlignY=35&desc=Aspiring%20QA%20Automation%20Engineer%20|%20SDET%20|%20C-DAC%20Student&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Avinash Kanade Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=220&section=header&text=Avinash%20Kanade&fontSize=50&fontAlignY=35&desc=Bachelor of Business Administration in Computer Applications|Certificate Course in Software Testing (CCST)C-DAC&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Avinash Kanade Header" />
 
 <p align="center">
 <a href="https://linkedin.com/in/avinash-kanade0051" target="_blank">
@@ -17,7 +17,7 @@
 </p>
 <p align="center">
 <a href="https://git.io/typing-svg">
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00B4D8&center=true&vCenter=true&width=550&lines=Bachelor of Business Administration in Computer Applications(BBACA)/Certificate Course in Software Testing (CCST)C-DAC;Designing+Robust+Test+Automation+Frameworks;Selenium+%7C+Playwright+%7C+REST+Assured+%7C+Appium;CI%2FCD+Pipelines+with+Jenkins+%26+Docker" alt="Typing SVG" />
 </a>
 </p>
 </div>
