@@ -134,11 +134,11 @@ Passionate **BBA in Computer Applications** graduate currently pursuing the **Ce
 - Developed an end-to-end regression automation framework automating **65+ critical test flows**, reducing manual testing effort by **60%**.
 - Integrated with Jenkins CI/CD to run automated smoke tests on code commits and send HTML execution reports.
 - **Reports & Proof:** [View Repository](https://github.com/Avinash-kanade/Selenium) | *(Add ExtentReports / Allure HTML report link or screenshot here)*
-
 ### 🔹 [Cross-Browser & REST API Automation Framework](https://github.com/Avinash-kanade/PlayWright)
 - **Tech Stack:** Playwright, Java, TestNG, ExtentReports, Postman, SQL
 - Built resilient automated UI regression scripts executing across **Chromium, Firefox, and WebKit**.
 - **Latest Execution Proof (18/18 Passed — 0 Failed, 0 Skipped):**
-  | Summary Dashboard | Test Execution Details |
+
+| Summary Dashboard | Test Execution Details |
 | :---: | :---: |
-| ![Playwright ExtentReport Summary](https://github.com/Avinash-kanade/Avinash-kanade/blob/main/PASTE_IMAGE_2_URL_HERE) | ![Playwright Test Cases](https://github.com/Avinash-kanade/Avinash-kanade/blob/main/PASTE_IMAGE_1_URL_HERE) |
+| ![Playwright ExtentReport Summary](PASTE_SUMMARY_DASHBOARD_IMAGE_URL) | ![Playwright Test Cases](PASTE_TEST_DETAILS_IMAGE_URL) |
