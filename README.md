@@ -15,6 +15,12 @@
 <img src="https://img.shields.io/badge/Resume-141414?style=flat&logo=googledrive&logoColor=34A853" alt="Resume" />
 </a>
 </p>
+<p align="center">
+<a href="https://git.io/typing-svg">
+
+</a>
+</p>
+</div>
 
 
 
