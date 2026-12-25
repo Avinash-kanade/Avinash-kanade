@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=220&section=header&text=Avinash%20Kanade&fontSize=50&fontAlignY=35&desc=QA%20Automation%20%26%20AI-QA%20Engineer%20%7C%20CCST%20(C-DAC)%20%7C%20BBA(CA)&descSize=19&descAlignY=58&animation=fadeIn" width="100%" alt="Avinash Kanade Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=220&section=header&text=Avinash%20Kanade&fontSize=50&fontAlignY=35&desc=QA%20Automation%20%26%20AI-QA%20Engineer%20%7C%20CCST%20(C-DAC)%20%7C%20BBA(CA)&descSize=19&descAlignY=58&animation=fadeIn" width="100%" alt="Avinash Kanade Header"desc=QA%20Automation%20Engineer%20%7C%20CCST%20CDAC%20%7C%20BBA%20CA&descSize=20 />
 
   <p align="center">
     <a href="https://linkedin.com/in/avinash-kanade0051" target="_blank">
