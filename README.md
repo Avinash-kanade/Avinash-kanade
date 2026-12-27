@@ -116,7 +116,7 @@ Passionate **BBA in Computer Applications** graduate currently pursuing the **Ce
 
 ---
 
-## 📚 Core Training Modules (C-DAC CCST — July 2026)
+## 📚 Core Training Modules (C-DAC CCST-AUG-2026-SOFTWARE-TESTING-)
 - **Operating Systems & Software Engineering:** Linux CLI, Shell Scripting, Process Management, SDLC, STLC, OOAD, UML, Agile/Scrum, Jira, Architecture Patterns & Code Reviews.
 - **Programming & Databases:** Core Java (OOP, Collections, Streams, Exceptions), MySQL, JDBC, JUnit 5, Python (`pytest`, Pandas, NumPy, Flask), HTML/CSS, JavaScript, TypeScript & Jest.
 - **Fundamentals of Testing & CI/CD:** Functional & Non-Functional Testing, Test Design (BVA/EP), Defect Lifecycle, Qase, Git, Docker, Jenkins Pipelines & Kubernetes.
