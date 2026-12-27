@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00B4D8&height=200&section=header&text=Avinash%20Kanade&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=QA%20Automation%20Engineer%20-%20CCST%20CDAC&descSize=20&descAlignY=60" width="100%" alt="Avinash Kanade Header" />
 
   <p align="center">
-    <a href="https://linkedin.com/in/avinash-kanade0051" target="_blank">
+    <a href="https://www.linkedin.com/in/avinash-kanade0051" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-141414?style=flat&logo=linkedin&logoColor=0077B5" alt="LinkedIn" />
     </a>
     <a href="https://github.com/Avinash-kanade" target="_blank">
@@ -50,7 +50,7 @@ Passionate **BBA in Computer Applications** graduate currently pursuing the **Ce
   <img src="https://img.shields.io/badge/CSS3-141414?style=flat&logo=css3&logoColor=1572B6" alt="CSS3" />
   <img src="https://img.shields.io/badge/MySQL-141414?style=flat&logo=mysql&logoColor=4479A1" alt="MySQL" />
   <img src="https://img.shields.io/badge/JDBC-141414?style=flat&logo=java&logoColor=white" alt="JDBC" />
-  <img src="https://img.shields.io/badge/Linux_&_Shell_Scripting-141414?style=flat&logo=linux&logoColor=FCC624" alt="Linux & Shell Scripting" />
+  <img src="https://img.shields.io/badge/Linux_%26_Shell_Scripting-141414?style=flat&logo=linux&logoColor=FCC624" alt="Linux & Shell Scripting" />
 </p>
 
 ### 🌐 Web, Mobile & Visual Test Automation
@@ -70,7 +70,7 @@ Passionate **BBA in Computer Applications** graduate currently pursuing the **Ce
   <img src="https://img.shields.io/badge/REST_Assured-141414?style=flat" alt="REST Assured" />
   <img src="https://img.shields.io/badge/Postman-141414?style=flat&logo=postman&logoColor=FF6C37" alt="Postman" />
   <img src="https://img.shields.io/badge/cURL-141414?style=flat&logo=curl&logoColor=073551" alt="cURL" />
-  <img src="https://img.shields.io/badge/Swagger_/_OpenAPI-141414?style=flat&logo=swagger&logoColor=85EA2D" alt="Swagger" />
+  <img src="https://img.shields.io/badge/Swagger_%2F_OpenAPI-141414?style=flat&logo=swagger&logoColor=85EA2D" alt="Swagger" />
   <img src="https://img.shields.io/badge/Apache_JMeter-141414?style=flat&logo=apache&logoColor=D22128" alt="Apache JMeter" />
   <img src="https://img.shields.io/badge/k6-141414?style=flat&logo=k6&logoColor=7D64FF" alt="k6" />
   <img src="https://img.shields.io/badge/Spring_Cloud_Contract-141414?style=flat&logo=spring&logoColor=6DB33F" alt="Spring Cloud Contract" />
@@ -85,9 +85,9 @@ Passionate **BBA in Computer Applications** graduate currently pursuing the **Ce
   <img src="https://img.shields.io/badge/pytest-141414?style=flat&logo=pytest&logoColor=0A9EDC" alt="pytest" />
   <img src="https://img.shields.io/badge/Jest-141414?style=flat&logo=jest&logoColor=C21325" alt="Jest" />
   <img src="https://img.shields.io/badge/Page_Object_Model-141414?style=flat" alt="Page Object Model" />
-  <img src="https://img.shields.io/badge/Data_Driven_&_Hybrid-141414?style=flat" alt="Data Driven & Hybrid" />
+  <img src="https://img.shields.io/badge/Data_Driven_%26_Hybrid-141414?style=flat" alt="Data Driven & Hybrid" />
   <img src="https://img.shields.io/badge/ExtentReports-141414?style=flat" alt="ExtentReports" />
-  <img src="https://img.shields.io/badge/Log4j_/_SLF4J-141414?style=flat" alt="Log4j / SLF4J" />
+  <img src="https://img.shields.io/badge/Log4j_%2F_SLF4J-141414?style=flat" alt="Log4j / SLF4J" />
 </p>
 
 ### 🚀 Build, CI/CD, Cloud & Test Management
@@ -107,11 +107,11 @@ Passionate **BBA in Computer Applications** graduate currently pursuing the **Ce
 ### 🤖 AI-Powered QA & Emerging Tech
 <p>
   <img src="https://img.shields.io/badge/GitHub_Copilot-141414?style=flat&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Playwright_AI_Codegen_&_MCP-141414?style=flat" alt="Playwright AI Codegen & MCP" />
+  <img src="https://img.shields.io/badge/Playwright_AI_Codegen_%26_MCP-141414?style=flat" alt="Playwright AI Codegen & MCP" />
   <img src="https://img.shields.io/badge/Prompt_Engineering-141414?style=flat" alt="Prompt Engineering" />
   <img src="https://img.shields.io/badge/Postbot_(Postman_AI)-141414?style=flat" alt="Postbot" />
-  <img src="https://img.shields.io/badge/GenAI_&_LLM_Testing-141414?style=flat" alt="GenAI & LLM Testing" />
-  <img src="https://img.shields.io/badge/Chatbot_&_Bias_Testing-141414?style=flat" alt="Chatbot & Bias Testing" />
+  <img src="https://img.shields.io/badge/GenAI_%26_LLM_Testing-141414?style=flat" alt="GenAI & LLM Testing" />
+  <img src="https://img.shields.io/badge/Chatbot_%26_Bias_Testing-141414?style=flat" alt="Chatbot & Bias Testing" />
 </p>
 
 ---
